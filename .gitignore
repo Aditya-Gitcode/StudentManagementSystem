@@ -1,0 +1,5 @@
+bin/
+out/
+.settings/
+*.class
+sources.txt
